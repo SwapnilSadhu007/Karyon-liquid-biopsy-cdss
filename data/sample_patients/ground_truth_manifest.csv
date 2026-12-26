@@ -1,0 +1,19 @@
+file_prefix,sample_id,patient_id,cohort,true_cancer_signal,true_tissue_of_origin
+patient_01_biliary_tract_GSM3107411,GSM3107411,BT0260,GSE113486,1,Biliary Tract
+patient_02_bladder_GSM3106927,GSM3106927,BL0121,GSE113486,1,Bladder
+patient_03_breast_GSM2850821,GSM2850821,BC1584,GSE106817,1,Breast
+patient_04_colorectal_GSM2850893,GSM2850893,CC1470,GSE106817,1,Colorectal
+patient_05_esophageal_GSM2851016,GSM2851016,EC0535,GSE106817,1,Esophageal
+patient_06_gastric_GSM2851086,GSM2851086,GC1324,GSE106817,1,Gastric
+patient_07_glioma_GSM3107563,GSM3107563,GL0061,GSE113486,1,Glioma
+patient_08_healthy_control_GSM2852681,GSM2852681,non-Cancer M11012502,GSE106817,0,Healthy Control
+patient_09_healthy_control_GSM2853155,GSM2853155,non-Cancer NB12020702,GSE106817,0,Healthy Control
+patient_10_healthy_control_GSM2851917,GSM2851917,XA0603,GSE106817,0,Healthy Control
+patient_11_healthy_control_GSM2852861,GSM2852861,non-Cancer M11061403,GSE106817,0,Healthy Control
+patient_12_healthy_control_GSM2851921,GSM2851921,XA0607,GSE106817,0,Healthy Control
+patient_13_liver_GSM3063417,GSM3063417,HC0188,GSE112264,1,Liver
+patient_14_lung_GSM2851250,GSM2851250,LK1468,GSE106817,1,Lung
+patient_15_ovarian_GSM2854453,GSM2854453,OV0355,GSE106817,1,Ovarian
+patient_16_pancreatic_GSM3063792,GSM3063792,PC0302,GSE112264,1,Pancreatic
+patient_17_prostate_GSM3063655,GSM3063655,PR1207,GSE112264,1,Prostate
+patient_18_sarcoma_GSM2854740,GSM2854740,SA0900,GSE106817,1,Sarcoma
