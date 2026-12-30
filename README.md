@@ -28,6 +28,23 @@ Full-stack bioinformatics, two-stage machine learning, SHAP explainability, and 
 ## Repository Structure
 ```text
 karyon-liquid-biopsy-cdss/
+|-- data/
+|   +-- sample_patients/      # 18 held-out standalone CSV/JSON digital blood samples
+|-- notebooks/                # End-to-end Phase 1-6 Jupyter Notebooks (.ipynb)
+|-- backend/
+|   |-- app/
+|   |   |-- main.py           # FastAPI routes (/api/analyze-sample, /api/simulate-biomarkers)
+|   |   |-- ml_engine.py      # Stage 1, Stage 2 & SHAP TreeExplainer inference
+|   |   |-- clinical_agent.py # FAISS RAG retrieval & structured clinician brief generator
+|   |   +-- schemas.py        # Pydantic request/response models
+|   |-- models/               # Serialized Stage 1 & Stage 2 .joblib bundles
+|   |-- guidelines_kb/        # 13 NCCN/ESMO-aligned diagnostic workup markdown protocols
+|   +-- vector_store/         # FAISS index (all-MiniLM-L6-v2 embeddings)
+|-- frontend/                 # React + Vite + Tailwind CSS + Recharts hospital dashboard
+|-- outputs/                  # Thesis ROC/PR curves, confusion matrix & global SHAP beeswarm plots
++-- Dockerfile                # Containerized deployment for Render / Hugging Face Spaces
+```text
+karyon-liquid-biopsy-cdss/
 â”œâ”€â”€ data/
 â”‚   â””â”€â”€ sample_patients/      # 18 held-out standalone CSV/JSON digital blood samples
 â”œâ”€â”€ notebooks/                # End-to-end Phase 1-6 Jupyter Notebooks (.ipynb)
