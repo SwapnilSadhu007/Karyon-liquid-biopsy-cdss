@@ -24,7 +24,7 @@ app.add_middleware(
 
 @app.get("/health")
 def health_check():
-    return {"status": "healthy", "service": "karyon-liquid-biopsy-cdss"}
+    return {"status": "healthy", "service": "liquid-biopsy-mced-cdss"}
 
 @app.get("/api/sample-patients")
 def list_sample_patients():
