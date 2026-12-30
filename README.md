@@ -5,8 +5,22 @@ Full-stack bioinformatics, two-stage machine learning, SHAP explainability, and 
 ## Benchmark Results (Held-Out Test Cohort)
 | Stage / Task | Model | Key Metrics |
 | :--- | :--- | :--- |
-| **Stage 1: Binary Cancer Screening** | LightGBM + L1 Biomarker Selection | **0.9986 AUROC | 0.9989 AUPRC | 98.27% Sens @ 98.08% Spec** |
+| **Stage 1: Binary Cancer Screening** | LightGBM + L1 Biomarker Selection | **0.9986 AUROC** | **0.9989 AUPRC** | **98.27% Sens @ 98.08% Spec** | 0.9989 AUPRC | 98.27% Sens @ 98.08% Spec** |
 | **Stage 2: 13-Organ Tissue Localization** | LightGBM (Confirmed Cancers) | **81.41% Top-1 Accuracy** • **91.93% Top-2 Localization Accuracy** |
+
+## Tech Stack
+
+| Category | Tools & Technologies | Role in Karyon |
+| :--- | :--- | :--- |
+| **Language & Runtime** | Python 3.11, JavaScript (ES6+), Node.js | Core backend, ML training, and frontend web runtime |
+| **Bioinformatics & GEO Data** | GEOparse, Pandas, NumPy, Regex | Multi-cohort ingestion (GSE106817, GSE113486, GSE112264), GPL21263 probe mapping, and deduplication |
+| **Preprocessing & Feature Selection** | Scikit-Learn (Pipeline, SimpleImputer, RobustScaler, VarianceThreshold, L1 LASSO), Imbalanced-Learn (SMOTE) | Leakage-free StratifiedKFold normalization and 80-biomarker L1 selection |
+| **Machine Learning Models** | LightGBM, XGBoost, Joblib | Stage 1 binary cancer screening (0.9986 AUROC) & Stage 2 13-organ localization (91.93% Top-2 accuracy) |
+| **Explainable AI (XAI)** | SHAP (TreeExplainer), Matplotlib | Patient-level Top-8 serum miRNA impact scores and global beeswarm summary plots |
+| **Agentic Workflow & Clinical RAG** | LangGraph (StateGraph), LangChain, Sentence-Transformers (all-MiniLM-L6-v2), FAISS, Gemini / OpenAI API | Local vector search over 13 NCCN/ESMO protocols and automated clinician brief generation |
+| **Backend REST API** | FastAPI, Uvicorn, Pydantic | High-speed inference endpoints (/api/analyze-sample, /api/simulate-biomarkers) |
+| **Frontend Clinical Dashboard** | React 18, Vite, Tailwind CSS, Recharts, Lucide React | Clinician Sign Up/Login gateway, risk gauge, Top-2 localization bars, SHAP charts, and biomarker simulator |
+| **Containerization & Deployment** | Docker, Git / GitHub, Hugging Face Spaces / Render, Vercel | Containerized API hosting and cloud frontend deployment |
 
 ## Model Evaluation Artifacts
 
