@@ -43,24 +43,7 @@ karyon-liquid-biopsy-cdss/
 |-- frontend/                 # React + Vite + Tailwind CSS + Recharts hospital dashboard
 |-- outputs/                  # Thesis ROC/PR curves, confusion matrix & global SHAP beeswarm plots
 +-- Dockerfile                # Containerized deployment for Render / Hugging Face Spaces
-```text
-karyon-liquid-biopsy-cdss/
-â”œâ”€â”€ data/
-â”‚   â””â”€â”€ sample_patients/      # 18 held-out standalone CSV/JSON digital blood samples
-â”œâ”€â”€ notebooks/                # End-to-end Phase 1-6 Jupyter Notebooks (.ipynb)
-â”œâ”€â”€ backend/
-â”‚   â”œâ”€â”€ app/
-â”‚   â”‚   â”œâ”€â”€ main.py           # FastAPI routes (/api/analyze-sample, /api/simulate-biomarkers)
-â”‚   â”‚   â”œâ”€â”€ ml_engine.py      # Stage 1, Stage 2 & SHAP TreeExplainer inference
-â”‚   â”‚   â”œâ”€â”€ clinical_agent.py # FAISS RAG retrieval & structured clinician brief generator
-â”‚   â”‚   â””â”€â”€ schemas.py        # Pydantic request/response models
-â”‚   â”œâ”€â”€ models/               # Serialized Stage 1 & Stage 2 .joblib bundles
-â”‚   â”œâ”€â”€ guidelines_kb/        # 13 NCCN/ESMO-aligned diagnostic workup markdown protocols
-â”‚   â””â”€â”€ vector_store/         # FAISS index (all-MiniLM-L6-v2 embeddings)
-â”œâ”€â”€ frontend/                 # React + Vite + Tailwind CSS + Recharts hospital dashboard
-â”œâ”€â”€ outputs/                  # Thesis ROC/PR curves, confusion matrix & global SHAP beeswarm plots
-â””â”€â”€ Dockerfile                # Containerized deployment for Render / Hugging Face Spaces
-```
+
 
 ## Live Deployment Guide
 1. **Backend (Hugging Face Spaces / Render):** Deploy directly from this GitHub repo using the root `Dockerfile`.
